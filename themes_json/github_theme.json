@@ -1,0 +1,143 @@
+{
+  "theme": {
+    "name": "GitHub Design System",
+    "version": "1.0.0",
+    "description": "GitHub.com의 클린하고 개발자 친화적인 디자인 시스템을 기반으로 한 테마"
+  },
+  "colors": {
+    "primary": {
+      "background": "rgb(255, 255, 255)",
+      "foreground": "rgb(31, 35, 40)",
+      "muted": "rgb(101, 109, 118)",
+      "accent": "rgb(9, 105, 218)"
+    },
+    "surface": {
+      "default": "rgb(255, 255, 255)",
+      "elevated": "rgb(246, 248, 250)",
+      "card": "rgb(246, 248, 250)",
+      "overlay": "rgba(31, 35, 40, 0.5)"
+    },
+    "text": {
+      "primary": "rgb(31, 35, 40)",
+      "secondary": "rgb(101, 109, 118)",
+      "tertiary": "rgb(139, 148, 158)",
+      "white": "rgb(255, 255, 255)"
+    },
+    "semantic": {
+      "success": "rgb(26, 127, 55)",
+      "warning": "rgb(154, 103, 0)",
+      "error": "rgb(207, 34, 46)",
+      "info": "rgb(9, 105, 218)"
+    },
+    "border": {
+      "default": "rgb(208, 215, 222)",
+      "muted": "rgb(234, 238, 242)"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "\"-apple-system\", \"BlinkMacSystemFont\", \"Segoe UI\", \"Helvetica\", \"Arial\", sans-serif",
+      "mono": "\"SFMono-Regular\", \"Consolas\", \"Liberation Mono\", \"Menlo\", monospace"
+    },
+    "fontSize": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem"
+    },
+    "fontWeight": {
+      "normal": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700"
+    },
+    "lineHeight": {
+      "tight": "1.25",
+      "normal": "1.5",
+      "relaxed": "1.75"
+    }
+  },
+  "components": {
+    "button": {
+      "borderRadius": {
+        "sm": "6px",
+        "default": "6px",
+        "lg": "6px"
+      },
+      "padding": {
+        "sm": "5px 16px",
+        "default": "8px 16px",
+        "lg": "10px 20px"
+      }
+    },
+    "card": {
+      "borderRadius": "6px",
+      "padding": "16px",
+      "shadow": {
+        "sm": "0 1px 0 rgba(31, 35, 40, 0.04)",
+        "default": "0 3px 6px rgba(140, 149, 159, 0.15)",
+        "lg": "0 8px 24px rgba(140, 149, 159, 0.2)"
+      }
+    },
+    "input": {
+      "borderRadius": "6px",
+      "padding": "8px 12px",
+      "border": "1px solid rgb(208, 215, 222)"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px"
+    },
+    "breakpoints": {
+      "mobile": "640px",
+      "tablet": "768px",
+      "desktop": "1024px",
+      "wide": "1280px"
+    },
+    "maxWidth": "1200px"
+  },
+  "effects": {
+    "borderRadius": {
+      "sm": "3px",
+      "default": "6px",
+      "lg": "8px",
+      "xl": "12px",
+      "full": "50px"
+    },
+    "boxShadow": {
+      "sm": "0 1px 0 rgba(31, 35, 40, 0.04)",
+      "default": "0 3px 6px rgba(140, 149, 159, 0.15)",
+      "lg": "0 8px 24px rgba(140, 149, 159, 0.2)",
+      "xl": "0 12px 28px rgba(140, 149, 159, 0.25)"
+    },
+    "blur": {
+      "sm": "4px",
+      "default": "8px",
+      "lg": "16px"
+    }
+  },
+  "usage": {
+    "description": "GitHub의 깔끔하고 개발자 친화적인 디자인 원칙을 따르는 테마입니다.",
+    "bestPractices": [
+      "일관된 간격과 타이포그래피 시스템",
+      "명확한 시각적 계층 구조",
+      "접근 가능한 색상 대비",
+      "개발 도구에 최적화된 디자인 패턴"
+    ],
+    "examples": [
+      "GitHub.com 웹사이트",
+      "GitHub Desktop 애플리케이션",
+      "개발자 도구 및 대시보드"
+    ]
+  }
+}

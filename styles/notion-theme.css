@@ -1,0 +1,222 @@
+/* Notion Theme - 완전 독립적인 CSS */
+
+/* Body-level Notion theme override */
+.notion-theme-body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(55, 53, 47) !important;
+  margin: 0;
+  padding: 0;
+}
+
+.notion-theme-root,
+.notion-theme-body {
+  /* Notion 색상 변수 */
+  --notion-bg-primary: rgb(255, 255, 255);
+  --notion-bg-elevated: rgb(251, 251, 250);
+  --notion-bg-card: rgb(247, 246, 243);
+  --notion-text-primary: rgb(55, 53, 47);
+  --notion-text-secondary: rgb(120, 119, 116);
+  --notion-text-tertiary: rgb(159, 159, 158);
+  --notion-accent: rgb(35, 131, 226);
+  --notion-border: rgb(227, 226, 224);
+  --notion-success: rgb(0, 135, 107);
+  --notion-warning: rgb(223, 171, 1);
+  --notion-error: rgb(235, 87, 87);
+  
+  /* 기본 스타일 (body에도 동일 적용) */
+  background-color: var(--notion-bg-primary);
+  color: var(--notion-text-primary);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif;
+}
+
+/* Linear 컴포넌트 오버라이드 - Notion 테마 */
+
+/* 버튼 스타일 오버라이드 */
+.notion-theme-root button,
+.notion-theme-body button {
+  border-radius: 3px !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+  transition: all 0.15s ease !important;
+  border: 1px solid rgba(15, 15, 15, 0.1) !important;
+  font-size: 14px !important;
+}
+
+.notion-theme-root button:hover,
+.notion-theme-body button:hover {
+  background-color: rgba(55, 53, 47, 0.08) !important;
+  border-color: rgba(15, 15, 15, 0.15) !important;
+}
+
+/* Tailwind 토큰 remap: Button/Card/Text colors */
+.notion-theme-root .bg-surface-elevated,
+.notion-theme-body .bg-surface-elevated { background-color: var(--notion-bg-elevated) !important; }
+.notion-theme-root .bg-surface-card,
+.notion-theme-body .bg-surface-card { background-color: var(--notion-bg-card) !important; }
+.notion-theme-root .text-text-primary,
+.notion-theme-body .text-text-primary { color: var(--notion-text-primary) !important; }
+.notion-theme-root .text-text-secondary,
+.notion-theme-body .text-text-secondary { color: var(--notion-text-secondary) !important; }
+.notion-theme-root .text-text-tertiary,
+.notion-theme-body .text-text-tertiary { color: var(--notion-text-tertiary) !important; }
+.notion-theme-root .border-text-secondary,
+.notion-theme-body .border-text-secondary { border-color: var(--notion-border) !important; }
+.notion-theme-root .border-text-tertiary,
+.notion-theme-body .border-text-tertiary { border-color: var(--notion-border) !important; }
+.notion-theme-root .text-primary-accent,
+.notion-theme-body .text-primary-accent { color: var(--notion-accent) !important; }
+
+/* Button radius remap */
+.notion-theme-root .rounded-button-primary,
+.notion-theme-body .rounded-button-primary { border-radius: 3px !important; }
+.notion-theme-root .rounded-button-secondary,
+.notion-theme-body .rounded-button-secondary { border-radius: 3px !important; }
+
+/* 카드 스타일 오버라이드 */
+.notion-theme-root .card,
+.notion-theme-body .card {
+  background-color: var(--notion-bg-primary) !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 3px !important;
+  box-shadow: rgba(15, 15, 15, 0.1) 0px 0px 0px 1px, rgba(15, 15, 15, 0.1) 0px 2px 4px !important;
+}
+
+.notion-theme-root .card-elevated,
+.notion-theme-body .card-elevated {
+  background-color: var(--notion-bg-elevated) !important;
+  box-shadow: rgba(15, 15, 15, 0.1) 0px 0px 0px 1px, rgba(15, 15, 15, 0.2) 0px 3px 6px, rgba(15, 15, 15, 0.4) 0px 9px 24px !important;
+}
+
+/* 타이포그래피 오버라이드 */
+.notion-theme-root h1,
+.notion-theme-root h2,
+.notion-theme-root h3,
+.notion-theme-root h4,
+.notion-theme-root h5,
+.notion-theme-root h6,
+.notion-theme-body h1,
+.notion-theme-body h2,
+.notion-theme-body h3,
+.notion-theme-body h4,
+.notion-theme-body h5,
+.notion-theme-body h6 {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  color: var(--notion-text-primary) !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+}
+
+.notion-theme-root p,
+.notion-theme-root span,
+.notion-theme-root div,
+.notion-theme-body p,
+.notion-theme-body span,
+.notion-theme-body div {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  line-height: 1.5 !important;
+}
+
+/* 뱃지 스타일 오버라이드 */
+.notion-theme-root .badge {
+  border-radius: 50px !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 0.75rem !important;
+  padding: 2px 8px !important;
+  border: none !important;
+}
+
+.notion-theme-root .badge-default {
+  background-color: rgba(35, 131, 226, 0.15) !important;
+  color: var(--notion-accent) !important;
+}
+
+.notion-theme-root .badge-success {
+  background-color: rgba(0, 135, 107, 0.15) !important;
+  color: var(--notion-success) !important;
+}
+
+.notion-theme-root .badge-warning {
+  background-color: rgba(223, 171, 1, 0.15) !important;
+  color: var(--notion-warning) !important;
+}
+
+.notion-theme-root .badge-destructive {
+  background-color: rgba(235, 87, 87, 0.15) !important;
+  color: var(--notion-error) !important;
+}
+
+.notion-theme-root .badge-secondary {
+  background-color: rgba(120, 119, 116, 0.15) !important;
+  color: var(--notion-text-secondary) !important;
+}
+
+/* 아바타 스타일 오버라이드 */
+.notion-theme-root .avatar {
+  background-color: var(--notion-bg-elevated) !important;
+  color: var(--notion-text-secondary) !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  border: 1px solid var(--notion-border) !important;
+}
+
+/* 입력 요소 스타일 오버라이드 */
+.notion-theme-root input,
+.notion-theme-root textarea,
+.notion-theme-root select,
+.notion-theme-body input,
+.notion-theme-body textarea,
+.notion-theme-body select {
+  background-color: var(--notion-bg-primary) !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 3px !important;
+  color: var(--notion-text-primary) !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+  font-size: 14px !important;
+}
+
+.notion-theme-root input:focus,
+.notion-theme-root textarea:focus,
+.notion-theme-root select:focus,
+.notion-theme-body input:focus,
+.notion-theme-body textarea:focus,
+.notion-theme-body select:focus {
+  border-color: var(--notion-accent) !important;
+  box-shadow: 0 0 0 2px rgba(35, 131, 226, 0.2) !important;
+  outline: none !important;
+}
+
+/* Notion-style subtle shadows */
+.notion-theme-root .shadow,
+.notion-theme-body .shadow {
+  box-shadow: rgba(15, 15, 15, 0.05) 0px 0px 0px 1px !important;
+}
+
+/* Notion-style database view */
+.notion-theme-root table,
+.notion-theme-body table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  width: 100% !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 3px !important;
+}
+
+.notion-theme-root th,
+.notion-theme-root td,
+.notion-theme-body th,
+.notion-theme-body td {
+  border-right: 1px solid var(--notion-border) !important;
+  border-bottom: 1px solid var(--notion-border) !important;
+  padding: 8px 12px !important;
+  text-align: left !important;
+}
+
+.notion-theme-root th,
+.notion-theme-body th {
+  background-color: var(--notion-bg-elevated) !important;
+  font-weight: 500 !important;
+  color: var(--notion-text-secondary) !important;
+  font-size: 14px !important;
+}

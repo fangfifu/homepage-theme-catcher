@@ -1,0 +1,143 @@
+{
+  "theme": {
+    "name": "Google Material Design",
+    "version": "1.0.0",
+    "description": "Google Material Design 3.0을 기반으로 한 모던하고 직관적인 디자인 시스템"
+  },
+  "colors": {
+    "primary": {
+      "background": "rgb(255, 255, 255)",
+      "foreground": "rgb(33, 33, 33)",
+      "muted": "rgb(117, 117, 117)",
+      "accent": "rgb(26, 115, 232)"
+    },
+    "surface": {
+      "default": "rgb(255, 255, 255)",
+      "elevated": "rgb(248, 250, 252)",
+      "card": "rgb(245, 245, 245)",
+      "overlay": "rgba(0, 0, 0, 0.4)"
+    },
+    "text": {
+      "primary": "rgb(33, 33, 33)",
+      "secondary": "rgb(117, 117, 117)",
+      "tertiary": "rgb(158, 158, 158)",
+      "white": "rgb(255, 255, 255)"
+    },
+    "semantic": {
+      "success": "rgb(52, 168, 83)",
+      "warning": "rgb(251, 188, 4)",
+      "error": "rgb(234, 67, 53)",
+      "info": "rgb(26, 115, 232)"
+    },
+    "border": {
+      "default": "rgb(218, 220, 224)",
+      "muted": "rgb(241, 243, 244)"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "\"Google Sans\", \"Roboto\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Arial\", sans-serif",
+      "mono": "\"Roboto Mono\", \"Consolas\", \"Monaco\", monospace"
+    },
+    "fontSize": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem"
+    },
+    "fontWeight": {
+      "normal": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700"
+    },
+    "lineHeight": {
+      "tight": "1.25",
+      "normal": "1.5",
+      "relaxed": "1.75"
+    }
+  },
+  "components": {
+    "button": {
+      "borderRadius": {
+        "sm": "4px",
+        "default": "8px",
+        "lg": "24px"
+      },
+      "padding": {
+        "sm": "8px 16px",
+        "default": "12px 24px",
+        "lg": "16px 32px"
+      }
+    },
+    "card": {
+      "borderRadius": "12px",
+      "padding": "16px",
+      "shadow": {
+        "sm": "0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24)",
+        "default": "0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23)",
+        "lg": "0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23)"
+      }
+    },
+    "input": {
+      "borderRadius": "4px",
+      "padding": "12px 16px",
+      "border": "1px solid rgb(218, 220, 224)"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px"
+    },
+    "breakpoints": {
+      "mobile": "640px",
+      "tablet": "768px",
+      "desktop": "1024px",
+      "wide": "1280px"
+    },
+    "maxWidth": "1200px"
+  },
+  "effects": {
+    "borderRadius": {
+      "sm": "4px",
+      "default": "8px",
+      "lg": "12px",
+      "xl": "16px",
+      "full": "9999px"
+    },
+    "boxShadow": {
+      "sm": "0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24)",
+      "default": "0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23)",
+      "lg": "0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23)",
+      "xl": "0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22)"
+    },
+    "blur": {
+      "sm": "4px",
+      "default": "8px",
+      "lg": "16px"
+    }
+  },
+  "usage": {
+    "description": "Google Material Design 3.0의 현대적이고 접근 가능한 디자인 원칙을 따르는 테마입니다.",
+    "bestPractices": [
+      "Material Design의 고도 시스템을 활용한 계층 구조",
+      "동적인 색상 시스템과 개인화된 사용자 경험",
+      "접근성을 고려한 색상 대비와 타이포그래피",
+      "일관된 애니메이션과 상호작용 패턴"
+    ],
+    "examples": [
+      "구글 워크스페이스 애플리케이션",
+      "안드로이드 Material You 디자인",
+      "모던 웹 애플리케이션 대시보드"
+    ]
+  }
+}

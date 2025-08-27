@@ -1,0 +1,231 @@
+{
+  "theme": {
+    "name": "Stripe Design System",
+    "version": "1.0.0",
+    "description": "Stripe.com의 모던하고 전문적인 디자인 시스템을 기반으로 한 테마 설정"
+  },
+  "colors": {
+    "primary": {
+      "background": "rgb(255, 255, 255)",
+      "foreground": "rgb(13, 16, 23)",
+      "muted": "rgb(108, 117, 125)",
+      "accent": "rgb(99, 91, 255)"
+    },
+    "surface": {
+      "default": "rgb(255, 255, 255)",
+      "elevated": "rgb(250, 250, 251)",
+      "card": "rgb(248, 249, 251)",
+      "overlay": "rgba(0, 0, 0, 0.5)"
+    },
+    "text": {
+      "primary": "rgb(13, 16, 23)",
+      "secondary": "rgb(108, 117, 125)",
+      "tertiary": "rgb(173, 181, 189)",
+      "white": "rgb(255, 255, 255)"
+    },
+    "semantic": {
+      "success": "rgb(0, 214, 126)",
+      "warning": "rgb(255, 183, 0)",
+      "error": "rgb(223, 71, 89)",
+      "info": "rgb(99, 91, 255)"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "\"Camphor\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif"
+    },
+    "headings": {
+      "h1": {
+        "fontSize": "60px",
+        "fontWeight": "700",
+        "lineHeight": "68px",
+        "color": "rgb(13, 16, 23)",
+        "margin": "0px"
+      },
+      "h2": {
+        "fontSize": "48px",
+        "fontWeight": "700",
+        "lineHeight": "56px",
+        "color": "rgb(13, 16, 23)",
+        "margin": "0px"
+      },
+      "h3": {
+        "fontSize": "36px",
+        "fontWeight": "600",
+        "lineHeight": "44px",
+        "color": "rgb(13, 16, 23)",
+        "margin": "0px"
+      },
+      "h4": {
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "lineHeight": "32px",
+        "color": "rgb(13, 16, 23)",
+        "margin": "0px"
+      }
+    },
+    "body": {
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "28px",
+      "color": "rgb(13, 16, 23)",
+      "margin": "0px"
+    },
+    "links": {
+      "primary": {
+        "fontSize": "18px",
+        "fontWeight": "500",
+        "lineHeight": "28px",
+        "color": "rgb(99, 91, 255)"
+      },
+      "secondary": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(108, 117, 125)"
+      },
+      "nav": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "color": "rgb(13, 16, 23)"
+      }
+    }
+  },
+  "components": {
+    "button": {
+      "variants": {
+        "primary": {
+          "background": "rgb(99, 91, 255)",
+          "color": "rgb(255, 255, 255)",
+          "border": "none",
+          "borderRadius": "6px"
+        },
+        "secondary": {
+          "background": "rgb(248, 249, 251)",
+          "color": "rgb(13, 16, 23)",
+          "border": "1px solid rgb(222, 226, 230)",
+          "borderRadius": "6px"
+        },
+        "outline": {
+          "background": "transparent",
+          "color": "rgb(99, 91, 255)",
+          "border": "1px solid rgb(99, 91, 255)",
+          "borderRadius": "6px"
+        },
+        "ghost": {
+          "background": "transparent",
+          "color": "rgb(13, 16, 23)",
+          "border": "none",
+          "borderRadius": "6px"
+        }
+      },
+      "sizes": {
+        "sm": {
+          "height": "36px",
+          "padding": "0 16px",
+          "fontSize": "14px"
+        },
+        "default": {
+          "height": "48px",
+          "padding": "0 24px",
+          "fontSize": "16px"
+        },
+        "lg": {
+          "height": "56px",
+          "padding": "0 32px",
+          "fontSize": "18px"
+        },
+        "xl": {
+          "height": "64px",
+          "padding": "0 40px",
+          "fontSize": "20px"
+        }
+      },
+      "radius": {
+        "none": "0px",
+        "default": "6px",
+        "primary": "6px",
+        "full": "9999px"
+      }
+    },
+    "card": {
+      "variants": {
+        "default": {
+          "background": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(222, 226, 230)",
+          "shadow": "0 4px 12px rgba(0, 0, 0, 0.08)"
+        },
+        "elevated": {
+          "background": "rgb(255, 255, 255)",
+          "border": "none",
+          "shadow": "0 8px 24px rgba(0, 0, 0, 0.12)"
+        },
+        "outline": {
+          "background": "transparent",
+          "border": "1px solid rgb(222, 226, 230)",
+          "shadow": "none"
+        }
+      },
+      "padding": {
+        "none": "0px",
+        "sm": "20px",
+        "default": "32px",
+        "lg": "40px",
+        "xl": "56px"
+      },
+      "radius": {
+        "none": "0px",
+        "default": "8px",
+        "primary": "12px",
+        "secondary": "16px"
+      }
+    }
+  },
+  "layout": {
+    "maxWidth": "1200px",
+    "spacing": {
+      "xs": "8px",
+      "sm": "16px",
+      "md": "24px",
+      "lg": "40px",
+      "xl": "56px",
+      "2xl": "80px"
+    },
+    "breakpoints": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1536px"
+    }
+  },
+  "effects": {
+    "backdropBlur": "blur(16px)",
+    "borderRadius": {
+      "button": {
+        "primary": "6px",
+        "secondary": "8px"
+      }
+    },
+    "shadows": {
+      "sm": "0 2px 4px rgba(0, 0, 0, 0.08)",
+      "default": "0 4px 12px rgba(0, 0, 0, 0.08)",
+      "lg": "0 8px 24px rgba(0, 0, 0, 0.12)"
+    }
+  },
+  "usage": {
+    "description": "Stripe.com의 전문적이고 신뢰감 있는 디자인 언어를 재현한 테마입니다. 금융 서비스에 적합한 깔끔하고 모던한 스타일이 특징입니다.",
+    "categories": ["professional", "fintech", "modern"],
+    "features": [
+      "전문적이고 신뢰감 있는 디자인",
+      "Camphor 폰트를 활용한 현대적 타이포그래피",
+      "보라색 액센트 컬러 시스템",
+      "깔끔한 카드 기반 레이아웃",
+      "금융 서비스에 최적화된 UI",
+      "높은 사용성과 접근성"
+    ],
+    "inspiration": "Stripe.com 웹사이트의 디자인 시스템",
+    "samplePages": ["결제 시스템", "금융 서비스", "SaaS 플랫폼"]
+  }
+}

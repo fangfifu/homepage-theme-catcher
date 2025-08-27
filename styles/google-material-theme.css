@@ -1,0 +1,218 @@
+/* Google Material Design Theme - 완전 독립적인 CSS */
+
+/* Body-level Material theme override */
+.google-material-theme-body {
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(33, 33, 33) !important;
+  margin: 0;
+  padding: 0;
+}
+
+.google-material-theme-root,
+.google-material-theme-body {
+  /* Material Design 색상 변수 */
+  --material-bg-primary: rgb(255, 255, 255);
+  --material-bg-elevated: rgb(248, 250, 252);
+  --material-bg-card: rgb(245, 245, 245);
+  --material-text-primary: rgb(33, 33, 33);
+  --material-text-secondary: rgb(117, 117, 117);
+  --material-text-tertiary: rgb(158, 158, 158);
+  --material-accent: rgb(26, 115, 232);
+  --material-border: rgb(218, 220, 224);
+  --material-success: rgb(52, 168, 83);
+  --material-warning: rgb(251, 188, 4);
+  --material-error: rgb(234, 67, 53);
+  
+  /* 기본 스타일 (body에도 동일 적용) */
+  background-color: var(--material-bg-primary);
+  color: var(--material-text-primary);
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif;
+}
+
+/* Linear 컴포넌트 오버라이드 - Material Design 테마 */
+
+/* 버튼 스타일 오버라이드 */
+.google-material-theme-root button,
+.google-material-theme-body button {
+  border-radius: 8px !important;
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1) !important;
+  text-transform: none !important;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23) !important;
+}
+
+.google-material-theme-root button:hover,
+.google-material-theme-body button:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Tailwind 토큰 remap: Button/Card/Text colors */
+.google-material-theme-root .bg-surface-elevated,
+.google-material-theme-body .bg-surface-elevated { background-color: var(--material-bg-elevated) !important; }
+.google-material-theme-root .bg-surface-card,
+.google-material-theme-body .bg-surface-card { background-color: var(--material-bg-card) !important; }
+.google-material-theme-root .text-text-primary,
+.google-material-theme-body .text-text-primary { color: var(--material-text-primary) !important; }
+.google-material-theme-root .text-text-secondary,
+.google-material-theme-body .text-text-secondary { color: var(--material-text-secondary) !important; }
+.google-material-theme-root .text-text-tertiary,
+.google-material-theme-body .text-text-tertiary { color: var(--material-text-tertiary) !important; }
+.google-material-theme-root .border-text-secondary,
+.google-material-theme-body .border-text-secondary { border-color: var(--material-border) !important; }
+.google-material-theme-root .border-text-tertiary,
+.google-material-theme-body .border-text-tertiary { border-color: var(--material-border) !important; }
+.google-material-theme-root .text-primary-accent,
+.google-material-theme-body .text-primary-accent { color: var(--material-accent) !important; }
+
+/* Button radius remap */
+.google-material-theme-root .rounded-button-primary,
+.google-material-theme-body .rounded-button-primary { border-radius: 8px !important; }
+.google-material-theme-root .rounded-button-secondary,
+.google-material-theme-body .rounded-button-secondary { border-radius: 8px !important; }
+
+/* 카드 스타일 오버라이드 */
+.google-material-theme-root .card,
+.google-material-theme-body .card {
+  background-color: var(--material-bg-primary) !important;
+  border: 1px solid var(--material-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1) !important;
+}
+
+.google-material-theme-root .card:hover,
+.google-material-theme-body .card:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23) !important;
+  transform: translateY(-4px) !important;
+}
+
+.google-material-theme-root .card-elevated,
+.google-material-theme-body .card-elevated {
+  background-color: var(--material-bg-elevated) !important;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22) !important;
+}
+
+/* 타이포그래피 오버라이드 */
+.google-material-theme-root h1,
+.google-material-theme-root h2,
+.google-material-theme-root h3,
+.google-material-theme-root h4,
+.google-material-theme-root h5,
+.google-material-theme-root h6,
+.google-material-theme-body h1,
+.google-material-theme-body h2,
+.google-material-theme-body h3,
+.google-material-theme-body h4,
+.google-material-theme-body h5,
+.google-material-theme-body h6 {
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+  color: var(--material-text-primary) !important;
+  font-weight: 600 !important;
+}
+
+.google-material-theme-root p,
+.google-material-theme-root span,
+.google-material-theme-root div,
+.google-material-theme-body p,
+.google-material-theme-body span,
+.google-material-theme-body div {
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+}
+
+/* 뱃지 스타일 오버라이드 */
+.google-material-theme-root .badge {
+  border-radius: 24px !important;
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  font-size: 0.75rem !important;
+}
+
+.google-material-theme-root .badge-default {
+  background-color: var(--material-accent) !important;
+  color: white !important;
+  border-color: var(--material-accent) !important;
+}
+
+.google-material-theme-root .badge-success {
+  background-color: var(--material-success) !important;
+  color: white !important;
+  border-color: var(--material-success) !important;
+}
+
+.google-material-theme-root .badge-warning {
+  background-color: var(--material-warning) !important;
+  color: var(--material-text-primary) !important;
+  border-color: var(--material-warning) !important;
+}
+
+.google-material-theme-root .badge-destructive {
+  background-color: var(--material-error) !important;
+  color: white !important;
+  border-color: var(--material-error) !important;
+}
+
+.google-material-theme-root .badge-secondary {
+  background-color: var(--material-bg-elevated) !important;
+  color: var(--material-text-secondary) !important;
+  border-color: var(--material-border) !important;
+}
+
+/* 아바타 스타일 오버라이드 */
+.google-material-theme-root .avatar {
+  background-color: var(--material-bg-elevated) !important;
+  color: var(--material-text-secondary) !important;
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+  border: 2px solid var(--material-border) !important;
+}
+
+/* 입력 요소 스타일 오버라이드 */
+.google-material-theme-root input,
+.google-material-theme-root textarea,
+.google-material-theme-root select,
+.google-material-theme-body input,
+.google-material-theme-body textarea,
+.google-material-theme-body select {
+  background-color: var(--material-bg-primary) !important;
+  border: 1px solid var(--material-border) !important;
+  border-radius: 4px !important;
+  color: var(--material-text-primary) !important;
+  font-family: "Google Sans", "Roboto", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Arial", sans-serif !important;
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1) !important;
+}
+
+.google-material-theme-root input:focus,
+.google-material-theme-root textarea:focus,
+.google-material-theme-root select:focus,
+.google-material-theme-body input:focus,
+.google-material-theme-body textarea:focus,
+.google-material-theme-body select:focus {
+  border-color: var(--material-accent) !important;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1) !important;
+  outline: none !important;
+}
+
+/* Material Design Ripple Effect */
+.google-material-theme-root button::before,
+.google-material-theme-body button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.google-material-theme-root button:active::before,
+.google-material-theme-body button:active::before {
+  width: 300px;
+  height: 300px;
+}

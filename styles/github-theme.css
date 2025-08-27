@@ -1,0 +1,209 @@
+/* GitHub Theme - 완전 독립적인 CSS */
+
+/* Body-level GitHub theme override */
+.github-theme-body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(31, 35, 40) !important;
+  margin: 0;
+  padding: 0;
+}
+
+.github-theme-root,
+.github-theme-body {
+  /* GitHub 색상 변수 */
+  --github-bg-primary: rgb(255, 255, 255);
+  --github-bg-elevated: rgb(246, 248, 250);
+  --github-bg-card: rgb(246, 248, 250);
+  --github-text-primary: rgb(31, 35, 40);
+  --github-text-secondary: rgb(101, 109, 118);
+  --github-text-tertiary: rgb(139, 148, 158);
+  --github-accent: rgb(9, 105, 218);
+  --github-border: rgb(208, 215, 222);
+  --github-success: rgb(26, 127, 55);
+  --github-warning: rgb(154, 103, 0);
+  --github-error: rgb(207, 34, 46);
+  
+  /* 기본 스타일 (body에도 동일 적용) */
+  background-color: var(--github-bg-primary);
+  color: var(--github-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif;
+}
+
+/* Linear 컴포넌트 오버라이드 - GitHub 테마 */
+
+/* 버튼 스타일 오버라이드 */
+.github-theme-root button,
+.github-theme-body button {
+  border-radius: 6px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+  border: 1px solid var(--github-border) !important;
+  position: relative !important;
+}
+
+.github-theme-root button:hover,
+.github-theme-body button:hover {
+  border-color: var(--github-text-secondary) !important;
+  box-shadow: 0 3px 6px rgba(140, 149, 159, 0.15) !important;
+}
+
+/* Tailwind 토큰 remap: Button/Card/Text colors */
+.github-theme-root .bg-surface-elevated,
+.github-theme-body .bg-surface-elevated { background-color: var(--github-bg-elevated) !important; }
+.github-theme-root .bg-surface-card,
+.github-theme-body .bg-surface-card { background-color: var(--github-bg-card) !important; }
+.github-theme-root .text-text-primary,
+.github-theme-body .text-text-primary { color: var(--github-text-primary) !important; }
+.github-theme-root .text-text-secondary,
+.github-theme-body .text-text-secondary { color: var(--github-text-secondary) !important; }
+.github-theme-root .text-text-tertiary,
+.github-theme-body .text-text-tertiary { color: var(--github-text-tertiary) !important; }
+.github-theme-root .border-text-secondary,
+.github-theme-body .border-text-secondary { border-color: var(--github-border) !important; }
+.github-theme-root .border-text-tertiary,
+.github-theme-body .border-text-tertiary { border-color: var(--github-border) !important; }
+.github-theme-root .text-primary-accent,
+.github-theme-body .text-primary-accent { color: var(--github-accent) !important; }
+
+/* Button radius remap */
+.github-theme-root .rounded-button-primary,
+.github-theme-body .rounded-button-primary { border-radius: 6px !important; }
+.github-theme-root .rounded-button-secondary,
+.github-theme-body .rounded-button-secondary { border-radius: 6px !important; }
+
+/* 카드 스타일 오버라이드 */
+.github-theme-root .card,
+.github-theme-body .card {
+  background-color: var(--github-bg-primary) !important;
+  border: 1px solid var(--github-border) !important;
+  border-radius: 6px !important;
+  box-shadow: 0 1px 0 rgba(31, 35, 40, 0.04) !important;
+}
+
+.github-theme-root .card-elevated,
+.github-theme-body .card-elevated {
+  background-color: var(--github-bg-elevated) !important;
+  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2) !important;
+}
+
+/* 타이포그래피 오버라이드 */
+.github-theme-root h1,
+.github-theme-root h2,
+.github-theme-root h3,
+.github-theme-root h4,
+.github-theme-root h5,
+.github-theme-root h6,
+.github-theme-body h1,
+.github-theme-body h2,
+.github-theme-body h3,
+.github-theme-body h4,
+.github-theme-body h5,
+.github-theme-body h6 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+  color: var(--github-text-primary) !important;
+  font-weight: 600 !important;
+}
+
+.github-theme-root p,
+.github-theme-root span,
+.github-theme-root div,
+.github-theme-body p,
+.github-theme-body span,
+.github-theme-body div {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+}
+
+/* 뱃지 스타일 오버라이드 */
+.github-theme-root .badge {
+  border-radius: 50px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 0.75rem !important;
+  padding: 4px 8px !important;
+  border: 1px solid transparent !important;
+}
+
+.github-theme-root .badge-default {
+  background-color: var(--github-accent) !important;
+  color: white !important;
+  border-color: var(--github-accent) !important;
+}
+
+.github-theme-root .badge-success {
+  background-color: rgba(26, 127, 55, 0.1) !important;
+  color: var(--github-success) !important;
+  border-color: rgba(26, 127, 55, 0.2) !important;
+}
+
+.github-theme-root .badge-warning {
+  background-color: rgba(154, 103, 0, 0.1) !important;
+  color: var(--github-warning) !important;
+  border-color: rgba(154, 103, 0, 0.2) !important;
+}
+
+.github-theme-root .badge-destructive {
+  background-color: rgba(207, 34, 46, 0.1) !important;
+  color: var(--github-error) !important;
+  border-color: rgba(207, 34, 46, 0.2) !important;
+}
+
+.github-theme-root .badge-secondary {
+  background-color: var(--github-bg-elevated) !important;
+  color: var(--github-text-secondary) !important;
+  border-color: var(--github-border) !important;
+}
+
+/* 아바타 스타일 오버라이드 */
+.github-theme-root .avatar {
+  background-color: var(--github-bg-elevated) !important;
+  color: var(--github-text-secondary) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+  border: 1px solid var(--github-border) !important;
+}
+
+/* 입력 요소 스타일 오버라이드 */
+.github-theme-root input,
+.github-theme-root textarea,
+.github-theme-root select,
+.github-theme-body input,
+.github-theme-body textarea,
+.github-theme-body select {
+  background-color: var(--github-bg-primary) !important;
+  border: 1px solid var(--github-border) !important;
+  border-radius: 6px !important;
+  color: var(--github-text-primary) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica", "Arial", sans-serif !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.github-theme-root input:focus,
+.github-theme-root textarea:focus,
+.github-theme-root select:focus,
+.github-theme-body input:focus,
+.github-theme-body textarea:focus,
+.github-theme-body select:focus {
+  border-color: var(--github-accent) !important;
+  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.1) !important;
+  outline: none !important;
+}
+
+/* GitHub-style alerts */
+.github-theme-root .alert,
+.github-theme-body .alert {
+  border-left: 4px solid var(--github-accent) !important;
+  border-radius: 6px !important;
+  background-color: rgba(9, 105, 218, 0.05) !important;
+}
+
+/* GitHub-style code blocks */
+.github-theme-root code,
+.github-theme-root pre,
+.github-theme-body code,
+.github-theme-body pre {
+  font-family: "SFMono-Regular", "Consolas", "Liberation Mono", "Menlo", monospace !important;
+  background-color: rgba(175, 184, 193, 0.2) !important;
+  border-radius: 3px !important;
+  padding: 2px 4px !important;
+}

@@ -1,0 +1,176 @@
+/* Stripe Theme - 완전 독립적인 CSS */
+
+/* Body-level Stripe theme override */
+.stripe-theme-body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(13, 16, 23) !important;
+  margin: 0;
+  padding: 0;
+}
+
+.stripe-theme-root,
+.stripe-theme-body {
+  /* Stripe 색상 변수 */
+  --stripe-bg-primary: rgb(255, 255, 255);
+  --stripe-bg-elevated: rgb(250, 250, 251);
+  --stripe-bg-card: rgb(248, 249, 251);
+  --stripe-text-primary: rgb(13, 16, 23);
+  --stripe-text-secondary: rgb(108, 117, 125);
+  --stripe-text-tertiary: rgb(173, 181, 189);
+  --stripe-accent: rgb(99, 91, 255);
+  --stripe-border: rgb(229, 231, 235);
+  --stripe-success: rgb(0, 214, 126);
+  --stripe-warning: rgb(255, 183, 0);
+  --stripe-error: rgb(223, 71, 89);
+  
+  /* 기본 스타일 (body에도 동일 적용) */
+  background-color: var(--stripe-bg-primary);
+  color: var(--stripe-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Linear 컴포넌트 오버라이드 - Stripe 테마 */
+
+/* 버튼 스타일 오버라이드 */
+.stripe-theme-root button,
+.stripe-theme-body button {
+  border-radius: 6px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Tailwind 토큰 remap: Button/Card/Text colors */
+.stripe-theme-root .bg-surface-elevated,
+.stripe-theme-body .bg-surface-elevated { background-color: var(--stripe-bg-elevated) !important; }
+.stripe-theme-root .bg-surface-card,
+.stripe-theme-body .bg-surface-card { background-color: var(--stripe-bg-card) !important; }
+.stripe-theme-root .text-text-primary,
+.stripe-theme-body .text-text-primary { color: var(--stripe-text-primary) !important; }
+.stripe-theme-root .text-text-secondary,
+.stripe-theme-body .text-text-secondary { color: var(--stripe-text-secondary) !important; }
+.stripe-theme-root .text-text-tertiary,
+.stripe-theme-body .text-text-tertiary { color: var(--stripe-text-tertiary) !important; }
+.stripe-theme-root .border-text-secondary,
+.stripe-theme-body .border-text-secondary { border-color: var(--stripe-border) !important; }
+.stripe-theme-root .border-text-tertiary,
+.stripe-theme-body .border-text-tertiary { border-color: var(--stripe-border) !important; }
+.stripe-theme-root .text-primary-accent,
+.stripe-theme-body .text-primary-accent { color: var(--stripe-accent) !important; }
+
+/* Button radius remap */
+.stripe-theme-root .rounded-button-primary,
+.stripe-theme-body .rounded-button-primary { border-radius: 6px !important; }
+.stripe-theme-root .rounded-button-secondary,
+.stripe-theme-body .rounded-button-secondary { border-radius: 6px !important; }
+
+/* 카드 스타일 오버라이드 */
+.stripe-theme-root .card,
+.stripe-theme-body .card {
+  background-color: var(--stripe-bg-primary) !important;
+  border: 1px solid var(--stripe-border) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+.stripe-theme-root .card-elevated,
+.stripe-theme-body .card-elevated {
+  background-color: var(--stripe-bg-elevated) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* 타이포그래피 오버라이드 */
+.stripe-theme-root h1,
+.stripe-theme-root h2,
+.stripe-theme-root h3,
+.stripe-theme-root h4,
+.stripe-theme-root h5,
+.stripe-theme-root h6,
+.stripe-theme-body h1,
+.stripe-theme-body h2,
+.stripe-theme-body h3,
+.stripe-theme-body h4,
+.stripe-theme-body h5,
+.stripe-theme-body h6 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  color: var(--stripe-text-primary) !important;
+  font-weight: 600 !important;
+}
+
+.stripe-theme-root p,
+.stripe-theme-root span,
+.stripe-theme-root div,
+.stripe-theme-body p,
+.stripe-theme-body span,
+.stripe-theme-body div {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+/* 뱃지 스타일 오버라이드 */
+.stripe-theme-root .badge {
+  border-radius: 6px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-weight: 500 !important;
+}
+
+.stripe-theme-root .badge-default {
+  background-color: var(--stripe-accent) !important;
+  color: white !important;
+  border-color: var(--stripe-accent) !important;
+}
+
+.stripe-theme-root .badge-success {
+  background-color: var(--stripe-success) !important;
+  color: white !important;
+  border-color: var(--stripe-success) !important;
+}
+
+.stripe-theme-root .badge-warning {
+  background-color: var(--stripe-warning) !important;
+  color: white !important;
+  border-color: var(--stripe-warning) !important;
+}
+
+.stripe-theme-root .badge-destructive {
+  background-color: var(--stripe-error) !important;
+  color: white !important;
+  border-color: var(--stripe-error) !important;
+}
+
+.stripe-theme-root .badge-secondary {
+  background-color: var(--stripe-bg-elevated) !important;
+  color: var(--stripe-text-secondary) !important;
+  border-color: var(--stripe-border) !important;
+}
+
+/* 아바타 스타일 오버라이드 */
+.stripe-theme-root .avatar {
+  background-color: var(--stripe-bg-elevated) !important;
+  color: var(--stripe-text-secondary) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+/* 입력 요소 스타일 오버라이드 */
+.stripe-theme-root input,
+.stripe-theme-root textarea,
+.stripe-theme-root select,
+.stripe-theme-body input,
+.stripe-theme-body textarea,
+.stripe-theme-body select {
+  background-color: var(--stripe-bg-primary) !important;
+  border: 1px solid var(--stripe-border) !important;
+  border-radius: 6px !important;
+  color: var(--stripe-text-primary) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+.stripe-theme-root input:focus,
+.stripe-theme-root textarea:focus,
+.stripe-theme-root select:focus,
+.stripe-theme-body input:focus,
+.stripe-theme-body textarea:focus,
+.stripe-theme-body select:focus {
+  border-color: var(--stripe-accent) !important;
+  box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.1) !important;
+}

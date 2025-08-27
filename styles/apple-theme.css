@@ -1,0 +1,433 @@
+/* Apple Korea Theme - 완전 독립적인 CSS */
+
+/* Body-level Apple theme override */
+.apple-theme-body {
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(29, 29, 31) !important;
+  margin: 0;
+  padding: 0;
+}
+
+.apple-theme-root,
+.apple-theme-body {
+  /* Apple Korea 색상 변수 */
+  --apple-bg-primary: rgb(255, 255, 255);
+  --apple-bg-elevated: rgb(251, 251, 253);
+  --apple-bg-card: rgb(247, 247, 247);
+  --apple-text-primary: rgb(29, 29, 31);
+  --apple-text-secondary: rgb(110, 110, 115);
+  --apple-text-tertiary: rgb(134, 134, 139);
+  --apple-accent: rgb(0, 113, 227);
+  --apple-border: rgb(210, 210, 215);
+  --apple-success: rgb(40, 205, 65);
+  --apple-warning: rgb(255, 149, 0);
+  --apple-error: rgb(255, 69, 58);
+  
+  /* 기본 스타일 (body에도 동일 적용) */
+  background-color: var(--apple-bg-primary);
+  color: var(--apple-text-primary);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+/* Linear 컴포넌트 오버라이드 - Apple 테마 */
+
+/* 버튼 스타일 오버라이드 (Button.tsx는 Tailwind 토큰 기반) */
+.apple-theme-root button,
+.apple-theme-body button {
+  border-radius: 12px !important;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+  font-weight: 400 !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Tailwind 토큰 remap: Button/Card/Text colors */
+.apple-theme-root .bg-surface-elevated,
+.apple-theme-body .bg-surface-elevated { background-color: var(--apple-bg-elevated) !important; }
+.apple-theme-root .bg-surface-card,
+.apple-theme-body .bg-surface-card { background-color: var(--apple-bg-card) !important; }
+.apple-theme-root .text-text-primary,
+.apple-theme-body .text-text-primary { color: var(--apple-text-primary) !important; }
+.apple-theme-root .text-text-secondary,
+.apple-theme-body .text-text-secondary { color: var(--apple-text-secondary) !important; }
+.apple-theme-root .text-text-tertiary,
+.apple-theme-body .text-text-tertiary { color: var(--apple-text-tertiary) !important; }
+.apple-theme-root .border-text-secondary,
+.apple-theme-body .border-text-secondary { border-color: var(--apple-border) !important; }
+.apple-theme-root .border-text-tertiary,
+.apple-theme-body .border-text-tertiary { border-color: var(--apple-border) !important; }
+.apple-theme-root .text-primary-accent,
+.apple-theme-body .text-primary-accent { color: var(--apple-accent) !important; }
+
+/* Button radius remap */
+.apple-theme-root .rounded-button-primary,
+.apple-theme-body .rounded-button-primary { border-radius: 12px !important; }
+.apple-theme-root .rounded-button-secondary,
+.apple-theme-body .rounded-button-secondary { border-radius: 8px !important; }
+
+/* 카드 스타일 오버라이드 */
+.apple-theme-root .card,
+.apple-theme-body .card {
+  background-color: var(--apple-bg-primary) !important;
+  border: 1px solid var(--apple-border) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.apple-theme-root .card-elevated,
+.apple-theme-body .card-elevated {
+  background-color: var(--apple-bg-elevated) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* 타이포그래피 오버라이드 */
+.apple-theme-root h1,
+.apple-theme-root h2,
+.apple-theme-root h3,
+.apple-theme-root h4,
+.apple-theme-root h5,
+.apple-theme-root h6,
+.apple-theme-body h1,
+.apple-theme-body h2,
+.apple-theme-body h3,
+.apple-theme-body h4,
+.apple-theme-body h5,
+.apple-theme-body h6 {
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+  color: var(--apple-text-primary) !important;
+  font-weight: 600 !important;
+}
+
+.apple-theme-root p,
+.apple-theme-root span,
+.apple-theme-root div,
+.apple-theme-body p,
+.apple-theme-body span,
+.apple-theme-body div {
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+}
+
+/* 뱃지 스타일 오버라이드 */
+.apple-theme-root .badge {
+  border-radius: 16px !important;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+  font-weight: 500 !important;
+}
+
+.apple-theme-root .badge-default {
+  background-color: var(--apple-accent) !important;
+  color: white !important;
+  border-color: var(--apple-accent) !important;
+}
+
+.apple-theme-root .badge-success {
+  background-color: var(--apple-success) !important;
+  color: white !important;
+  border-color: var(--apple-success) !important;
+}
+
+.apple-theme-root .badge-warning {
+  background-color: var(--apple-warning) !important;
+  color: white !important;
+  border-color: var(--apple-warning) !important;
+}
+
+.apple-theme-root .badge-destructive {
+  background-color: var(--apple-error) !important;
+  color: white !important;
+  border-color: var(--apple-error) !important;
+}
+
+.apple-theme-root .badge-secondary {
+  background-color: var(--apple-bg-elevated) !important;
+  color: var(--apple-text-secondary) !important;
+  border-color: var(--apple-border) !important;
+}
+
+/* 아바타 스타일 오버라이드 */
+.apple-theme-root .avatar {
+  background-color: var(--apple-bg-elevated) !important;
+  color: var(--apple-text-secondary) !important;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+}
+
+/* 입력 요소 스타일 오버라이드 */
+.apple-theme-root input,
+.apple-theme-root textarea,
+.apple-theme-root select,
+.apple-theme-body input,
+.apple-theme-body textarea,
+.apple-theme-body select {
+  background-color: var(--apple-bg-primary) !important;
+  border: 1px solid var(--apple-border) !important;
+  border-radius: 8px !important;
+  color: var(--apple-text-primary) !important;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif !important;
+}
+
+.apple-theme-root input:focus,
+.apple-theme-root textarea:focus,
+.apple-theme-root select:focus,
+.apple-theme-body input:focus,
+.apple-theme-body textarea:focus,
+.apple-theme-body select:focus {
+  border-color: var(--apple-accent) !important;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.1) !important;
+}
+
+/* 버튼 스타일 (기존) */
+.apple-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  outline: none;
+}
+
+.apple-btn-primary {
+  background-color: var(--apple-accent);
+  color: white;
+}
+
+.apple-btn-primary:hover {
+  background-color: rgb(0, 100, 200);
+}
+
+.apple-btn-secondary {
+  background-color: var(--apple-bg-card);
+  color: var(--apple-text-primary);
+  border: 1px solid var(--apple-border);
+}
+
+.apple-btn-secondary:hover {
+  background-color: var(--apple-bg-elevated);
+}
+
+.apple-btn-outline {
+  background-color: transparent;
+  color: var(--apple-accent);
+  border: 1px solid var(--apple-accent);
+}
+
+.apple-btn-outline:hover {
+  background-color: var(--apple-accent);
+  color: white;
+}
+
+/* 카드 스타일 */
+.apple-card {
+  background-color: var(--apple-bg-primary);
+  border: 1px solid var(--apple-border);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.apple-card-elevated {
+  background-color: var(--apple-bg-primary);
+  border: none;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.apple-card-outline {
+  background-color: transparent;
+  border: 1px solid var(--apple-border);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: none;
+}
+
+/* 타이포그래피 */
+.apple-h1 {
+  font-size: 80px;
+  font-weight: 600;
+  line-height: 84px;
+  color: var(--apple-text-primary);
+  margin: 0;
+}
+
+.apple-h2 {
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 68px;
+  color: var(--apple-text-primary);
+  margin: 0;
+}
+
+.apple-h3 {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 52px;
+  color: var(--apple-text-primary);
+  margin: 0;
+}
+
+.apple-h4 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 36px;
+  color: var(--apple-text-primary);
+  margin: 0;
+}
+
+.apple-body {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 29px;
+  color: var(--apple-text-primary);
+  margin: 0;
+}
+
+.apple-text-secondary {
+  color: var(--apple-text-secondary);
+}
+
+.apple-text-accent {
+  color: var(--apple-accent);
+}
+
+/* 입력 요소 */
+.apple-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--apple-border);
+  border-radius: 12px;
+  background-color: var(--apple-bg-elevated);
+  color: var(--apple-text-primary);
+  font-size: 17px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.apple-input:focus {
+  border-color: var(--apple-accent);
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.1);
+}
+
+.apple-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--apple-border);
+  border-radius: 12px;
+  background-color: var(--apple-bg-elevated);
+  color: var(--apple-text-primary);
+  font-size: 17px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.apple-textarea:focus {
+  border-color: var(--apple-accent);
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.1);
+}
+
+/* 레이아웃 */
+.apple-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.apple-section {
+  padding: 48px 0;
+}
+
+.apple-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.apple-grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.apple-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* 헤더 */
+.apple-header {
+  background-color: var(--apple-bg-primary);
+  border-bottom: 1px solid var(--apple-border);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.apple-nav {
+  display: flex;
+  align-items: center;
+  justify-content: between;
+  gap: 32px;
+}
+
+.apple-nav-link {
+  color: var(--apple-text-primary);
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.apple-nav-link:hover {
+  color: var(--apple-accent);
+}
+
+.apple-nav-link.active {
+  color: var(--apple-accent);
+}
+
+/* 알림/뱃지 */
+.apple-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.apple-badge-default {
+  background-color: var(--apple-bg-elevated);
+  color: var(--apple-text-primary);
+}
+
+.apple-badge-success {
+  background-color: var(--apple-success);
+  color: white;
+}
+
+.apple-badge-warning {
+  background-color: var(--apple-warning);
+  color: white;
+}
+
+.apple-badge-error {
+  background-color: var(--apple-error);
+  color: white;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .apple-h1 { font-size: 48px; line-height: 52px; }
+  .apple-h2 { font-size: 40px; line-height: 44px; }
+  .apple-h3 { font-size: 32px; line-height: 36px; }
+  .apple-h4 { font-size: 24px; line-height: 28px; }
+  .apple-body { font-size: 18px; line-height: 25px; }
+  .apple-container { padding: 0 16px; }
+  .apple-section { padding: 32px 0; }
+}
